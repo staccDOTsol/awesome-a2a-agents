@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 ## Awesome A2A Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated collection of Google Agent-to-Agent (A2A) compatible agents and tools
